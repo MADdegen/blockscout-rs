@@ -10,7 +10,7 @@ async-trait = "0.1"
 blockscout-client = { workspace = true }
 blockscout-endpoint-swagger = { git = "https://github.com/blockscout/blockscout-rs", rev = "4a755c5" }
 blockscout-service-launcher = { workspace = true, features = ["database-1"] }
-bytes = "1.2"
+bytes = "1.11"
 chrono = "0.4"
 config = "0.13"
 convert_case = "0.6.0"

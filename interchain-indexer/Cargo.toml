@@ -50,7 +50,7 @@ prost-types = { version = "0.14" }
 prost-wkt = { version = "0.7.0" }
 prost-wkt-build = { version = "0.7.0" }
 prost-wkt-types = { version = "0.7.0" }
-rand = { version = "0.9" }
+rand = { version = "0.10" }
 reqwest = { version = "0.12.5", features = ["json"] }
 reqwest-middleware = { version = "0.3.3" }
 reqwest-retry = { version = "0.6.1" }
@@ -73,7 +73,7 @@ serde_with = { version = "3.6.1" }
 strum = { version = "0.27" }
 strum_macros = { version = "0.27" }
 thiserror = { version = "2.0.10" }
-tokio = { version = "1.47", features = ["full"] }
+tokio = { version = "1.50", features = ["full"] }
 tonic = { version = "0.14" }
 tonic-prost = { version = "0.14" }
 tonic-prost-build = { version = "0.14" }
