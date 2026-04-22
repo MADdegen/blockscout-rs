@@ -16,7 +16,7 @@ async-trait = "0.1"
 blockscout-service-launcher = { workspace = true, features = ["database-1"] }
 sea-orm = "1.0.1"
 serde = "1.0"
-tokio = { version = "1.23", features = ["rt-multi-thread", "macros"] }
+tokio = { version = "1.52", features = ["rt-multi-thread", "macros"] }
 tonic = { workspace = true }
 tracing = "0.1"
 alloy = { workspace = true, features = ["provider-ws", "provider-http"] }
